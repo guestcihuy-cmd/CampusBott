@@ -1,0 +1,190 @@
+[
+    {
+        "category": "KRS",
+        "questions": [
+            "apa itu krs",
+            "bagaimana cara mengisi krs",
+            "cara mengisi kartu rencana studi",
+            "kapan pengisian krs",
+            "apa fungsi krs",
+            "batal tambah krs",
+            "revisi krs",
+            "kelebihan SKS saat KRS",
+            "kenapa tidak bisa isi krs"
+        ],
+        "answer": "**KRS (Kartu Rencana Studi)** adalah daftar mata kuliah yang direncanakan untuk diambil mahasiswa pada satu semester.\n\nSecara umum, langkah pengisian KRS adalah:\n1. Masuk ke portal akademik kampus.\n2. Pilih menu KRS atau pengisian rencana studi.\n3. Pilih mata kuliah sesuai paket semester dan ketentuan akademik.\n4. Periksa jadwal agar tidak bentrok.\n5. Simpan dan konfirmasi KRS.\n\nJika mengalami kendala seperti tombol simpan terkunci atau mata kuliah penuh, pastikan status pembayaran UKT sudah lunas atau konsultasikan dengan Dosen Pembimbing Akademik (DPA)."
+    },
+    {
+        "category": "KHS dan Nilai",
+        "questions": [
+            "apa itu khs",
+            "bagaimana melihat nilai",
+            "cara cek nilai semester",
+            "kapan nilai keluar",
+            "apa perbedaan krs dan khs",
+            "nilai E atau D apakah harus mengulang",
+            "cara perbaikan nilai",
+            "sanggah nilai kuliah"
+        ],
+        "answer": "**KHS (Kartu Hasil Studi)** berisi hasil nilai mata kuliah yang telah ditempuh mahasiswa dalam satu semester.\n\nUntuk melihat KHS, biasanya mahasiswa perlu:\n1. Login ke portal akademik.\n2. Buka menu Hasil Studi atau KHS.\n3. Pilih semester yang ingin diperiksa.\n\nJika terdapat ketidaksesuaian nilai atau nilai belum diinput oleh dosen, segera hubungi dosen pengampu mata kuliah tersebut atau bagian administrasi akademik sebelum masa sanggah nilai ditutup."
+    },
+    {
+        "category": "IPK dan IPS",
+        "questions": [
+            "apa itu ipk",
+            "apa itu ips",
+            "perbedaan ipk dan ips",
+            "bagaimana cara menghitung ipk",
+            "cara meningkatkan ipk",
+            "batas minimal ipk aman",
+            "apa itu predikat cumlaude"
+        ],
+        "answer": "**IPS** adalah Indeks Prestasi Semester, yaitu gambaran hasil belajar dalam satu semester. **IPK** adalah Indeks Prestasi Kumulatif, yaitu gambaran hasil belajar secara keseluruhan dari semester-semester yang telah ditempuh.\n\nCara menghitung IPK didasarkan pada jumlah total SKS dikali bobot nilai dibagi total SKS yang diambil. Untuk predikat *cumlaude* (dengan pujian), biasanya syarat minimal IPK adalah 3.50 dengan masa studi tepat waktu dan tanpa nilai D atau E."
+    },
+    {
+        "category": "Jadwal Kuliah",
+        "questions": [
+            "bagaimana melihat jadwal kuliah",
+            "di mana jadwal kuliah",
+            "cara mengetahui jadwal kelas",
+            "jadwal kuliah saya",
+            "bagaimana jika jadwal bentrok",
+            "pindah kelas kuliah",
+            "jadwal kuliah pengganti makeup class"
+        ],
+        "answer": "Jadwal kuliah umumnya dapat dilihat melalui portal akademik atau sistem informasi akademik kampus.\n\nPeriksa hari, jam, mata kuliah, ruang kelas, dan nama dosen pengampu. Jika terdapat jadwal yang bertabrakan atau perubahan kelas (*makeup class*), segera konfirmasi kepada ketua kelas, program studi, atau dosen yang bersangkutan."
+    },
+    {
+        "category": "Pembayaran UKT/SPP",
+        "questions": [
+            "bagaimana cara membayar spp",
+            "cara membayar ukt",
+            "di mana melihat tagihan kuliah",
+            "bagaimana jika pembayaran belum terkonfirmasi",
+            "kapan batas pembayaran",
+            "cicilan ukt",
+            "penundaan pembayaran ukt",
+            "banding ukt"
+        ],
+        "answer": "Informasi tagihan dan pembayaran biaya kuliah (UKT/SPP) biasanya tersedia di portal akademik atau kanal pembayaran resmi mitra bank kampus.\n\nJika mengalami kendala keuangan, beberapa kampus menyediakan fasilitas pengajuan keringanan, cicilan, atau penundaan pembayaran UKT melalui bagian keuangan/kemahasiswaan dengan melampirkan berkas pendukung."
+    },
+    {
+        "category": "Cuti Akademik",
+        "questions": [
+            "bagaimana cara mengajukan cuti kuliah",
+            "apa itu cuti akademik",
+            "syarat cuti kuliah",
+            "apakah cuti kuliah harus membayar",
+            "maksimal cuti kuliah berapa semester"
+        ],
+        "answer": "Cuti akademik adalah izin resmi untuk tidak mengikuti kegiatan perkuliahan pada periode semester tertentu tanpa dihitung sebagai masa studi aktif.\n\nBiasanya mahasiswa diperbolehkan mengambil cuti maksimal 2 semester selama masa studi. Pengajuan cuti harus dilakukan sebelum masa pembayaran UKT semester berjalan dengan mengisi formulir ke bagian akademik."
+    },
+    {
+        "category": "Surat Akademik",
+        "questions": [
+            "bagaimana membuat surat aktif kuliah",
+            "cara meminta surat keterangan mahasiswa",
+            "cara mengurus surat akademik",
+            "surat keterangan aktif mahasiswa",
+            "surat izin penelitian",
+            "surat pengantar magang"
+        ],
+        "answer": "Untuk mengurus surat keterangan (seperti surat aktif kuliah, pengantar magang, atau izin penelitian), periksa apakah kampus menyediakan layanan mandiri secara online di portal akademik atau melalui loket pelayanan tata usaha fakultas.\n\nSiapkan data diri, NIM, keperluan surat, serta alamat instansi yang dituju jika diperlukan."
+    },
+    {
+        "category": "Kontak Akademik",
+        "questions": [
+            "siapa yang harus dihubungi jika ada masalah akademik",
+            "kontak bagian akademik",
+            "bagaimana menghubungi prodi",
+            "saya punya masalah dengan perkuliahan",
+            "kontak dosen pembimbing akademik",
+            "alamat email fakultas"
+        ],
+        "answer": "Untuk masalah akademik, langkah pertama adalah berkonsultasi dengan Dosen Pembimbing Akademik (DPA). Jika memerlukan tindakan administratif, kamu dapat menghubungi admin program studi (prodi) atau bagian layanan akademik fakultas.\n\nGunakan email resmi kampus dan bahasa yang sopan saat mengirim pesan."
+    },
+    {
+        "category": "Organisasi dan Kegiatan",
+        "questions": [
+            "bagaimana cara ikut organisasi kampus",
+            "apa manfaat ikut organisasi",
+            "di mana melihat kegiatan mahasiswa",
+            "cara mendaftar ukm",
+            "kegiatan kemahasiswaan",
+            "pemilihan bem dpm"
+        ],
+        "answer": "Informasi organisasi mahasiswa, Unit Kegiatan Mahasiswa (UKM), dan berbagai event kampus diumumkan melalui akun media sosial resmi kemahasiswaan atau portal kampus.\n\nKeikutsertaan dalam organisasi sangat bermanfaat untuk membangun relasi, melatih kepemimpinan, serta mendapatkan poin SKKM/SKPI untuk kelulusan."
+    },
+    {
+        "category": "Skripsi dan Tugas Akhir",
+        "questions": [
+            "apa syarat mengajukan skripsi",
+            "bagaimana cara daftar sidang skripsi",
+            "minimal sks untuk ambil skripsi",
+            "pembimbing skripsi",
+            "seminar hasil",
+            "sidang komprehensif"
+        ],
+        "answer": "**Tugas Akhir / Skripsi** adalah karya ilmiah wajib bagi mahasiswa tingkat akhir.\n\nSyarat umum pengajuannya meliputi:\n1. Telah mencapai batas minimal SKS (biasanya 120-138 SKS).\n2. Memiliki IPK minimum yang ditentukan prodi.\n3. Lulus mata kuliah metodologi penelitian atau prasyarat khusus.\n4. Menyelesaikan administrasi keuangan dan proposal penelitian yang disetujui kaprodi."
+    },
+    {
+        "category": "Beasiswa dan Bantuan",
+        "questions": [
+            "info beasiswa kampus",
+            "cara daftar beasiswa",
+            "syarat beasiswa",
+            "beasiswa bidikmisi atau kip kuliah",
+            "beasiswa prestasi",
+            "bantuan biaya pendidikan"
+        ],
+        "answer": "Kampus menyediakan berbagai program beasiswa, baik dari pemerintah (seperti KIP-Kuliah), pihak swasta, maupun yayasan internal.\n\nInformasi pendaftaran, jadwal seleksi, dan persyaratan berkas (seperti transkrip nilai, surat keterangan tidak mampu, atau sertifikat prestasi) diumumkan secara berkala melalui website resmi bagian kemahasiswaan."
+    },
+    {
+        "category": "Perpustakaan",
+        "questions": [
+            "cara pinjam buku di perpus",
+            "jam operasional perpustakaan",
+            "bebas pustaka",
+            "kartu anggota perpustakaan",
+            "denda keterlambatan buku perpustakaan"
+        ],
+        "answer": "Perpustakaan kampus menyediakan layanan peminjaman buku fisik maupun akses e-journal digital.\n\nUntuk meminjam buku, mahasiswa cukup menunjukkan Kartu Tanda Mahasiswa (KTM) digital atau fisik ke petugas. Pastikan mengembalikan buku tepat waktu untuk menghindari denda keterlambatan, serta urus surat bebas pustaka saat hendak lulus."
+    },
+    {
+        "category": "Magang dan MBKM",
+        "questions": [
+            "apa itu mbkm",
+            "cara konversi sks magang",
+            "program pertukaran pelajar",
+            "kampus mengajar",
+            "magang bersertifikat"
+        ],
+        "answer": "**MBKM (Merdeka Belajar Kampus Merdeka)** adalah program dari kementerian yang memberi hak bagi mahasiswa untuk belajar di luar program studi.\n\nProgram populer meliputi Magang Bersertifikat, Studi Independen, Kampus Mengajar, dan Pertukaran Pelajar. SKS yang ditempuh selama program dapat dikonversi ke mata kuliah setelah disetujui oleh dosen pembimbing akademik dan fakultas."
+    },
+    {
+        "category": "Wisuda dan Kelulusan",
+        "questions": [
+            "syarat wisuda",
+            "cara daftar wisuda",
+            "kapan jadwal wisuda",
+            "pengambilan ijazah dan transkrip",
+            "yudisium kelulusan"
+        ],
+        "answer": "Syarat utama pendaftaran wisuda meliputi:\n1. Telah dinyatakan lulus sidang skripsi dan yudisium oleh prodi.\n2. Menyelesaikan seluruh tanggungan SKS dan nilai tanpa ada nilai yang kosong/E.\n3. Melunasi administrasi keuangan akhir.\n4. Menyerahkan laporan tugas akhir ke perpustakaan (bebas pustaka) dan mengisi formulir wisuda di portal akademik."
+    },
+    {
+        "category": "Salam",
+        "questions": [
+            "hai",
+            "halo",
+            "selamat pagi",
+            "selamat siang",
+            "selamat sore",
+            "selamat malam",
+            "p",
+            "assalamu alaikum",
+            "hallo min"
+        ],
+        "answer": "Halo! 👋 Saya **CampusBot**, asisten informasi akademik mahasiswa. Kamu bisa bertanya seputar KRS, KHS, IPK, jadwal kuliah, pembayaran, cuti akademik, skripsi, beasiswa, hingga layanan kampus lainnya!"
+    }
+]

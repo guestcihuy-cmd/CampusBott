@@ -1,0 +1,11 @@
+question,expected,predicted,score,status
+apa itu krs,KRS,KRS,1.00,PASS
+cara melihat nilai semester,KHS dan Nilai,KHS dan Nilai,0.71,PASS
+perbedaan ipk dan ips,IPK dan IPS,IPK dan IPS,1.00,PASS
+jadwal kuliah saya bentrok,Jadwal Kuliah,Jadwal Kuliah,0.78,PASS
+cara membayar ukt,Pembayaran UKT/SPP,Pembayaran UKT/SPP,1.00,PASS
+syarat cuti kuliah,Cuti Akademik,Cuti Akademik,1.00,PASS
+cara buat surat aktif kuliah,Surat Akademik,Surat Akademik,0.60,PASS
+kontak bagian akademik,Kontak Akademik,Kontak Akademik,1.00,PASS
+cara daftar ukm,Organisasi dan Kegiatan,Organisasi dan Kegiatan,0.68,PASS
+halo selamat pagi,Salam,Salam,0.74,PASS
