@@ -29,8 +29,10 @@ CampusBot adalah aplikasi chatbot asisten informasi akademik mahasiswa berbasis 
 ## Cara Mendapatkan Kode
 
 Pilih salah satu:
-
-1. **Clone dari GitHub**
+1. **Hosting Gratis Netlify**
+   https://sistem-informasi-kampus.netlify.app
+   
+3. **Clone dari GitHub**
    ```bash
    git clone [https://github.com/username/CampusBot.git](https://github.com/username/CampusBot.git)
 
@@ -50,7 +52,7 @@ pip install -r requirements.txt
 ```
 
 
-2. **Jalankan aplikasi Streamlit**:
+3. **Jalankan aplikasi Streamlit**:
 ```bash
 streamlit run app.py
 
