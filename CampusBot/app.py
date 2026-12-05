@@ -99,7 +99,7 @@ with metric1:
 with metric2:
     st.markdown("<div class='info-card'><div class='info-label'>Metode</div><div class='info-value'>Similarity</div></div>", unsafe_allow_html=True)
 with metric3:
-    st.markdown("<div class='info-card'><div class='info-label'>Mode</div><div class='info-value'>Offline JSON</div></div>", unsafe_allow_html=True)
+    st.markdown("<div class='info-card'><div class='info-label'>Mode</div><div class='info-value'>Offline</div></div>", unsafe_allow_html=True)
 
 st.write("")
 left_col, right_col = st.columns([2.15, 1], gap="large")
